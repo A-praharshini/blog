@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Solo Girl Travel - Registration</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #fff6f9;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            color: white;
+            padding: 40px;
+            text-align: center;
+            font-family: cursive;
+        }
+
+        h1, h2 {
+            color: #ae385b;
+            font-family: cursive;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 40px auto;
+            background-color: #ffe3ec;
+            padding: 30px 40px;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #d44c7c;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #ffb6c1;
+            border-radius: 10px;
+            font-size: 16px;
+            font-family: cursive;
+        }
+
+        input[type="radio"] {
+            width: auto;
+            margin-right: 10px;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        button {
+            background-color: #ff5e8e;
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            border-radius: 12px;
+            font-size: 18px;
+            cursor: pointer;
+            font-family: cursive;
+            transition: background 0.3s;
+            align-content: center;
+            }
+
+        button:hover {
+            background-color: #ff7eb3;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Solo Girl Travel🌼</h1>
+    <p>✨Book Your Travel Confidently & Beautifully✨</p>
+</header>
+
+<div class="container">
+    <h2>Travel Registration Form</h2>
+        <!-- Personal Info -->
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" name="fullName" placeholder="Your full name" required>
+
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob" required>
+
+         <label for="contact">contact</label>
+        <input type="number" id="number" name="ph no" placeholder="mobile number" required>
+         <button>Confirm Booking</button>
+
